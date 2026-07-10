@@ -1,8 +1,8 @@
 #include <Arduino.h>
 #include <HX711.h>
 
-#define DOT 5
-#define SCK 6
+#define DOT 10
+#define SCK 11
 
 //Thiết lập các thông số hiệu chuẩn cho cảm biến lực
 long khong_vat = 398000; // Giá trị đọc khi không có vật
